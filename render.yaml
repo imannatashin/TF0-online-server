@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: team-fortress-0-rooms
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
